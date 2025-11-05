@@ -1,4 +1,4 @@
-# Paytm Clone - UI Project
+# Paytm- UI Project
 
 A modern, responsive Paytm-style digital wallet app UI built with React, Vite, and Tailwind CSS. This is a frontend-only project showcasing a clean, professional UI design similar to the Paytm app.
 
